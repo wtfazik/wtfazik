@@ -5,6 +5,6 @@
 <g font-family="Segoe UI, Arial" fill="#f7ecdc">
 <text x="24" y="32" fill="#f58a72" font-size="15" font-weight="600" letter-spacing="1.8">GITHUB ACTIVITY</text>
 <text x="218" y="32" font-size="15" fill="#b9bfca">Past year</text>
-<text id="contributions" x="23" y="81" font-family="Georgia" font-size="40">16</text><text x="25" y="111" font-size="17" fill="#d6d8df">Public contributions</text>
+<text id="contributions" x="23" y="81" font-family="Georgia" font-size="40">17</text><text x="25" y="111" font-size="17" fill="#d6d8df">Public contributions</text>
 <path d="M215 54v57" stroke="#414650"/>
 <text id="days" x="246" y="81" font-size="40" font-family="Georgia">8</text><text x="248" y="111" font-size="17" fill="#d6d8df">Active days</text></g></svg>
